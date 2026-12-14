@@ -1,0 +1,14 @@
+{
+  "name": "student-platform",
+  "version": "1.0.0",
+  "description": "منصة الطلاب - موقع ثابت (Firebase) بيتشغل على Railway",
+  "private": true,
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
